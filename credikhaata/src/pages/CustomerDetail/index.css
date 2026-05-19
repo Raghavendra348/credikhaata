@@ -1,0 +1,47 @@
+.customer-detail {
+  padding: 40px;
+}
+
+.customer-detail h1 {
+  margin-bottom: 10px;
+}
+
+.customer-detail h2 {
+  margin-top: 30px;
+}
+
+.loan-card {
+  background: white;
+  margin-top: 20px;
+
+  padding: 25px;
+  border-radius: 18px;
+
+  box-shadow: 0 8px 20px
+    rgba(0, 0, 0, 0.08);
+}
+
+.loan-card p {
+  margin: 10px 0;
+}
+
+.overdue-loan {
+  border-left: 8px solid red;
+}
+
+.loan-card h4 {
+  margin-top: 25px;
+}
+
+.repayment-item {
+  background: #f1f5f9;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 8px;
+}
+
+@media screen and (max-width: 768px) {
+  .customer-detail {
+    padding: 20px;
+  }
+}

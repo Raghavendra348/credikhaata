@@ -1,0 +1,29 @@
+.dashboard {
+  padding: 40px;
+}
+
+.dashboard h1 {
+  margin-bottom: 30px;
+  color: #1e293b;
+}
+
+.grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(
+      auto-fit,
+      minmax(
+        300px,
+        1fr
+      )
+    );
+
+  gap: 25px;
+}
+
+@media screen and (max-width: 768px) {
+  .dashboard {
+    padding: 20px;
+  }
+}

@@ -1,0 +1,43 @@
+.customer-card {
+  background: white;
+  border-radius: 18px;
+  padding: 25px;
+
+  box-shadow: 0 8px 20px
+    rgba(0, 0, 0, 0.08);
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.customer-card:hover {
+  transform: translateY(-8px);
+}
+
+.customer-card h2 {
+  margin-bottom: 15px;
+  color: #1e293b;
+}
+
+.customer-card p {
+  margin: 10px 0;
+  font-size: 15px;
+}
+
+.overdue {
+  border-left: 8px solid red;
+}
+
+.status {
+  margin-top: 15px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.safe {
+  color: green;
+}
+
+.danger {
+  color: red;
+}
